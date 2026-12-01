@@ -1,4 +1,4 @@
-# Project-Bfloat
+# Project - Bfloat16
 
 A BFloat16 adder/subtractor written in Verilog, with a testbench and a small wrapper so you can run it on a Basys3 board using the switches and LEDs.
 
